@@ -7,9 +7,6 @@
     "email": "shyam190501@gmail.com"
   },
   "license": "MIT",
-  "homepage": "https://github.com/shyam/resume-tailor-ai-plugin",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/shyam/resume-tailor-ai-plugin"
-  }
+  "homepage": "https://github.com/shyam-1905/resume-tailor-ai-plugin",
+  "repository": "https://github.com/shyam-1905/resume-tailor-ai-plugin"
 }
