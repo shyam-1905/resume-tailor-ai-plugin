@@ -1,0 +1,5 @@
+{
+  "name": "tailored-resume",
+  "description": "Multi-agent tailoring system that optimizes your resume for a specific job description using parallel AI agents",
+  "invocationPattern": "tailored-resume"
+}

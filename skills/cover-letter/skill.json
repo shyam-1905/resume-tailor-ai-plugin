@@ -1,0 +1,5 @@
+{
+  "name": "cover-letter",
+  "description": "Generates tailored cover letters matching your resume and the target job description",
+  "invocationPattern": "cover-letter"
+}

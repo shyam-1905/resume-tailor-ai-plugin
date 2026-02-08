@@ -1,0 +1,15 @@
+{
+  "name": "resume-tailor-ai",
+  "version": "1.0.0",
+  "description": "AI-powered resume tailoring system with multi-agent processing, ATS optimization, and automated document generation via Google Drive integration",
+  "author": {
+    "name": "shyam",
+    "email": "shyam190501@gmail.com"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/shyam/resume-tailor-ai-plugin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shyam/resume-tailor-ai-plugin"
+  }
+}

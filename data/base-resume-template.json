@@ -1,0 +1,183 @@
+{
+  "_comment": "This is a template for your base resume. Fill in your actual information and save as 'base-resume.json'",
+  "personal_info": {
+    "full_name": "Your Full Name",
+    "email": "your.email@example.com",
+    "phone": "+1-234-567-8900",
+    "location": {
+      "city": "San Francisco",
+      "state": "CA",
+      "country": "USA",
+      "postal_code": "94102"
+    },
+    "linkedin": "https://linkedin.com/in/yourprofile",
+    "github": "https://github.com/yourusername",
+    "portfolio": "https://yourportfolio.com",
+    "website": "https://yourwebsite.com"
+  },
+  "profile_summary": "Software Engineer with 5 years of experience building scalable web applications using modern technologies. Proven track record of delivering high-quality software that drives business growth. Passionate about clean code, best practices, and continuous learning.",
+  "work_experience": [
+    {
+      "company": "Tech Company Inc",
+      "position": "Senior Software Engineer",
+      "location": "San Francisco, CA",
+      "start_date": "2022-06",
+      "end_date": "Present",
+      "is_current": true,
+      "achievements": [
+        "Led development of microservices architecture serving 1M+ daily active users, improving system reliability from 95% to 99.9%",
+        "Reduced API response times by 60% through database optimization and caching strategies, improving user experience",
+        "Mentored 3 junior engineers on best practices for code review, testing, and deployment"
+      ],
+      "technologies": ["Python", "Django", "PostgreSQL", "AWS", "Docker", "Kubernetes", "Redis"]
+    },
+    {
+      "company": "Startup XYZ",
+      "position": "Software Engineer",
+      "location": "Remote",
+      "start_date": "2020-01",
+      "end_date": "2022-05",
+      "is_current": false,
+      "achievements": [
+        "Built RESTful APIs serving 50K requests per day using Node.js and Express, enabling mobile app launch",
+        "Implemented CI/CD pipeline using GitHub Actions, reducing deployment time from 2 hours to 15 minutes",
+        "Collaborated with product and design teams to deliver 5 major features on schedule"
+      ],
+      "technologies": ["JavaScript", "Node.js", "Express", "MongoDB", "React", "AWS", "Git"]
+    },
+    {
+      "company": "Previous Company LLC",
+      "position": "Junior Developer",
+      "location": "New York, NY",
+      "start_date": "2019-06",
+      "end_date": "2019-12",
+      "is_current": false,
+      "achievements": [
+        "Developed internal tools using Python and Flask, saving team 10 hours per week on manual tasks",
+        "Fixed 30+ bugs and implemented 15+ features across legacy codebases"
+      ],
+      "technologies": ["Python", "Flask", "JavaScript", "jQuery", "MySQL"]
+    }
+  ],
+  "skills": {
+    "technical": [
+      "Python (Django, Flask, FastAPI)",
+      "JavaScript (Node.js, React, Vue)",
+      "Databases (PostgreSQL, MongoDB, Redis, MySQL)",
+      "Cloud (AWS - EC2, S3, Lambda, RDS)",
+      "DevOps (Docker, Kubernetes, CI/CD, GitHub Actions)",
+      "APIs (RESTful, GraphQL)",
+      "Testing (Jest, Pytest, TDD)",
+      "Git, Linux, Agile/Scrum"
+    ],
+    "soft_skills": [
+      "Cross-functional collaboration (worked with Product, Design, Sales teams)",
+      "Technical leadership (mentored 5+ junior engineers)",
+      "Problem-solving and debugging",
+      "Clear technical communication (documentation, code reviews)"
+    ],
+    "certifications": [
+      {
+        "name": "AWS Certified Solutions Architect - Associate",
+        "issuer": "Amazon Web Services",
+        "date": "2023-06",
+        "credential_id": "ABC123XYZ",
+        "url": "https://www.credly.com/badges/..."
+      }
+    ],
+    "languages": [
+      {
+        "language": "English",
+        "proficiency": "Native"
+      },
+      {
+        "language": "Spanish",
+        "proficiency": "Professional"
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "University of Example",
+      "degree": "Bachelor of Science",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2019-05",
+      "gpa": 3.7,
+      "honors": ["Dean's List", "Cum Laude"],
+      "relevant_coursework": [
+        "Data Structures and Algorithms",
+        "Database Systems",
+        "Software Engineering",
+        "Machine Learning"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Open Source Contribution - Django REST Framework",
+      "description": "Contributed 5 pull requests fixing bugs and adding features to popular Python REST framework",
+      "technologies": ["Python", "Django", "REST APIs", "Open Source"],
+      "url": "https://github.com/encode/django-rest-framework",
+      "github": "https://github.com/yourusername/contributions",
+      "achievements": [
+        "Fixed critical bug affecting 10K+ users",
+        "Added new pagination feature adopted in version 3.14"
+      ],
+      "date": "2023-03"
+    },
+    {
+      "name": "Personal Project - Budget Tracker App",
+      "description": "Full-stack web app for personal finance management with 500+ active users",
+      "technologies": ["React", "Node.js", "PostgreSQL", "AWS", "Stripe API"],
+      "url": "https://budgettracker.example.com",
+      "github": "https://github.com/yourusername/budget-tracker",
+      "achievements": [
+        "Built authentication, data visualization, and Stripe payment integration",
+        "Deployed to AWS with auto-scaling and 99.5% uptime"
+      ],
+      "date": "2022-11"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Optimizing Microservices Performance in Cloud Environments",
+      "authors": ["Your Name", "Co-Author Name"],
+      "publication": "Journal of Software Engineering",
+      "date": "2024-01",
+      "url": "https://example.com/publication",
+      "doi": "10.1234/example.2024.001"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Employee of the Quarter",
+      "issuer": "Tech Company Inc",
+      "date": "2023-Q2",
+      "description": "Recognized for exceptional contribution to microservices migration project"
+    },
+    {
+      "name": "Best Capstone Project",
+      "issuer": "University of Example",
+      "date": "2019-05",
+      "description": "Awarded for machine learning project achieving 95% accuracy on dataset"
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Code for Good",
+      "role": "Volunteer Software Developer",
+      "start_date": "2021-06",
+      "end_date": null,
+      "description": "Build and maintain websites for non-profit organizations, contributing 5-10 hours per month"
+    }
+  ],
+  "metadata": {
+    "version": "base",
+    "last_updated": "2026-02-07T14:30:00Z",
+    "target_roles": ["Software Engineer", "Backend Engineer", "Full Stack Developer"],
+    "ats_keywords": [
+      "Python", "JavaScript", "AWS", "Docker", "Microservices", "APIs", "Agile", "CI/CD"
+    ],
+    "tailored_for": null
+  }
+}

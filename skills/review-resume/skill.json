@@ -1,0 +1,5 @@
+{
+  "name": "review-resume",
+  "description": "Provides comprehensive ATS scoring and quality review with detailed feedback and improvement suggestions",
+  "invocationPattern": "review-resume"
+}

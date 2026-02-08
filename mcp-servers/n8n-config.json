@@ -1,0 +1,47 @@
+{
+  "mcpServers": {
+    "n8n-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "supergateway",
+        "--streamableHttp",
+        "https://n8n.yennashyamprasadreddy.com/mcp-server/http",
+        "--header",
+        "authorization:Bearer {{N8N_MCP_TOKEN}}"
+      ]
+    }
+  },
+  "endpoints": {
+    "resume_to_document": {
+      "description": "Convert resume JSON to formatted DOCX and PDF, upload to Google Drive",
+      "request": {
+        "method": "POST",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body_template": {
+          "headers": {},
+          "query": {},
+          "body": "{{RESUME_JSON}}"
+        }
+      },
+      "response": {
+        "type": "object",
+        "contains": [
+          "url",
+          "docx_url",
+          "pdf_url",
+          "file_id"
+        ],
+        "description": "Returns Google Drive URLs for generated documents"
+      }
+    }
+  },
+  "usage_notes": [
+    "The n8n workflow expects the full resume JSON in the request body",
+    "It generates both DOCX and PDF formats automatically",
+    "Response includes direct Google Drive links to both documents",
+    "Files are uploaded to the configured Google Drive folder"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "resume-versions",
+  "description": "Lists all saved resume versions from data/versions/ directory with metadata. Shows version dates, target roles, ATS scores, and modification times.",
+  "invocationPattern": "resume-versions"
+}

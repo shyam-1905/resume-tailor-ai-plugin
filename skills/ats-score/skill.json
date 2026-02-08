@@ -1,0 +1,5 @@
+{
+  "name": "ats-score",
+  "description": "Quick ATS compatibility check with score (0-100) and actionable recommendations",
+  "invocationPattern": "ats-score"
+}

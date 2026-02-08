@@ -1,0 +1,5 @@
+{
+  "name": "generate-document",
+  "description": "Creates professional DOCX and PDF documents via n8n workflow with Google Drive integration",
+  "invocationPattern": "generate-document"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "full-pipeline",
+  "description": "Complete end-to-end automation: tailors resume, reviews it, and generates final documents in one command",
+  "invocationPattern": "full-pipeline"
+}

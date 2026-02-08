@@ -1,0 +1,181 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ATS-Optimized Resume Schema",
+  "description": "Comprehensive JSON schema for resume data optimized for Applicant Tracking Systems",
+  "type": "object",
+  "required": ["personal_info", "profile_summary", "work_experience", "skills", "education"],
+  "properties": {
+    "personal_info": {
+      "type": "object",
+      "required": ["full_name", "email", "phone"],
+      "properties": {
+        "full_name": {"type": "string"},
+        "email": {"type": "string", "format": "email"},
+        "phone": {"type": "string"},
+        "location": {
+          "type": "object",
+          "properties": {
+            "city": {"type": "string"},
+            "state": {"type": "string"},
+            "country": {"type": "string"},
+            "postal_code": {"type": "string"}
+          }
+        },
+        "linkedin": {"type": "string", "format": "uri"},
+        "github": {"type": "string", "format": "uri"},
+        "portfolio": {"type": "string", "format": "uri"},
+        "website": {"type": "string", "format": "uri"}
+      }
+    },
+    "profile_summary": {
+      "type": "string",
+      "description": "2-4 sentence professional summary tailored to target role",
+      "maxLength": 500
+    },
+    "work_experience": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["company", "position", "start_date", "achievements"],
+        "properties": {
+          "company": {"type": "string"},
+          "position": {"type": "string"},
+          "location": {"type": "string"},
+          "start_date": {"type": "string", "pattern": "^\\d{4}-\\d{2}$"},
+          "end_date": {"type": ["string", "null"], "pattern": "^(\\d{4}-\\d{2}|Present)$"},
+          "is_current": {"type": "boolean"},
+          "achievements": {
+            "type": "array",
+            "description": "Bullet points using STAR method (Situation, Task, Action, Result)",
+            "items": {"type": "string"},
+            "minItems": 2
+          },
+          "technologies": {
+            "type": "array",
+            "items": {"type": "string"},
+            "description": "Technologies used in this role (for ATS keyword matching)"
+          }
+        }
+      }
+    },
+    "skills": {
+      "type": "object",
+      "properties": {
+        "technical": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "Programming languages, frameworks, tools"
+        },
+        "soft_skills": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "Leadership, communication, problem-solving"
+        },
+        "certifications": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {"type": "string"},
+              "issuer": {"type": "string"},
+              "date": {"type": "string"},
+              "credential_id": {"type": "string"},
+              "url": {"type": "string", "format": "uri"}
+            }
+          }
+        },
+        "languages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "language": {"type": "string"},
+              "proficiency": {"type": "string", "enum": ["Native", "Fluent", "Professional", "Intermediate", "Basic"]}
+            }
+          }
+        }
+      }
+    },
+    "education": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["institution", "degree", "field_of_study"],
+        "properties": {
+          "institution": {"type": "string"},
+          "degree": {"type": "string"},
+          "field_of_study": {"type": "string"},
+          "graduation_date": {"type": "string"},
+          "gpa": {"type": "number"},
+          "honors": {"type": "array", "items": {"type": "string"}},
+          "relevant_coursework": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "projects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "description"],
+        "properties": {
+          "name": {"type": "string"},
+          "description": {"type": "string"},
+          "technologies": {"type": "array", "items": {"type": "string"}},
+          "url": {"type": "string", "format": "uri"},
+          "github": {"type": "string", "format": "uri"},
+          "achievements": {"type": "array", "items": {"type": "string"}},
+          "date": {"type": "string"}
+        }
+      }
+    },
+    "publications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {"type": "string"},
+          "authors": {"type": "array", "items": {"type": "string"}},
+          "publication": {"type": "string"},
+          "date": {"type": "string"},
+          "url": {"type": "string", "format": "uri"},
+          "doi": {"type": "string"}
+        }
+      }
+    },
+    "awards": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {"type": "string"},
+          "issuer": {"type": "string"},
+          "date": {"type": "string"},
+          "description": {"type": "string"}
+        }
+      }
+    },
+    "volunteer": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "organization": {"type": "string"},
+          "role": {"type": "string"},
+          "start_date": {"type": "string"},
+          "end_date": {"type": ["string", "null"]},
+          "description": {"type": "string"}
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "version": {"type": "string"},
+        "last_updated": {"type": "string", "format": "date-time"},
+        "target_roles": {"type": "array", "items": {"type": "string"}},
+        "ats_keywords": {"type": "array", "items": {"type": "string"}},
+        "tailored_for": {"type": ["string", "null"], "description": "Job title/company this version was tailored for"}
+      }
+    }
+  }
+}

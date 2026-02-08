@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Sensitive config (contains auth tokens)
+.mcp.json
+
+# User data
+data/base-resume.json
+data/tailored-resumes/*.json
+
+# Node modules if any
+node_modules/
