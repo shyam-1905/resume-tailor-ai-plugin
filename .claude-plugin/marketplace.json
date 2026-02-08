@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "resume-tailor-ai-marketplace",
+  "description": "AI-powered resume tailoring plugins with multi-agent processing and ATS optimization",
+  "owner": {
+    "name": "Shyam",
+    "email": "shyam190501@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "resume-tailor-ai",
+      "description": "AI-powered resume tailoring system with multi-agent processing, ATS optimization, and automated document generation via Google Drive integration",
+      "version": "1.0.0",
+      "author": {
+        "name": "Shyam",
+        "email": "shyam190501@gmail.com"
+      },
+      "source": "./plugins/resume-tailor-ai",
+      "category": "productivity",
+      "homepage": "https://github.com/shyam-1905/resume-tailor-ai-plugin"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "personal_info": {
+    "full_name": "Alex Chen",
+    "email": "alex.chen@email.com",
+    "phone": "+1-415-555-0123",
+    "location": {
+      "city": "San Francisco",
+      "state": "CA",
+      "country": "USA",
+      "postal_code": "94102"
+    },
+    "linkedin": "https://linkedin.com/in/alexchen",
+    "github": "https://github.com/alexchen",
+    "portfolio": "https://alexchen.dev",
+    "website": "https://alexchen.com"
+  },
+  "profile_summary": "Full-stack Software Engineer with 6 years of experience building scalable cloud applications and leading engineering teams. Proven track record of architecting high-performance systems serving millions of users. Expert in modern web technologies, cloud infrastructure, and agile methodologies.",
+  "work_experience": [
+    {
+      "company": "CloudTech Solutions",
+      "position": "Senior Software Engineer",
+      "location": "San Francisco, CA",
+      "start_date": "2021-03",
+      "end_date": "Present",
+      "is_current": true,
+      "achievements": [
+        "Architected and deployed microservices platform on AWS serving 2M+ daily active users with 99.99% uptime",
+        "Reduced cloud infrastructure costs by 35% ($400K annually) through optimization of Lambda functions and S3 storage strategies",
+        "Led team of 5 engineers in migrating monolith to microservices, completing project 2 months ahead of schedule",
+        "Implemented real-time analytics dashboard using React and WebSockets, increasing customer engagement by 45%",
+        "Mentored 4 junior developers on best practices for code review, testing, and CI/CD pipelines"
+      ],
+      "technologies": ["Python", "Django", "FastAPI", "React", "TypeScript", "AWS", "Docker", "Kubernetes", "PostgreSQL", "Redis", "GraphQL"]
+    },
+    {
+      "company": "StartupHub Inc",
+      "position": "Software Engineer",
+      "location": "Remote",
+      "start_date": "2019-06",
+      "end_date": "2021-02",
+      "is_current": false,
+      "achievements": [
+        "Built RESTful APIs handling 100K requests/day using Node.js and Express, enabling mobile app launch that reached 50K downloads in 3 months",
+        "Designed and implemented OAuth 2.0 authentication system securing 10K+ user accounts with zero security incidents",
+        "Developed automated testing framework using Jest and Cypress, improving code coverage from 40% to 85%",
+        "Collaborated with product team to deliver 12 major features across 6 sprint cycles with 95% on-time delivery rate"
+      ],
+      "technologies": ["JavaScript", "Node.js", "Express", "React", "MongoDB", "AWS", "Docker", "Jest", "Cypress", "Git"]
+    },
+    {
+      "company": "Digital Innovations LLC",
+      "position": "Junior Full Stack Developer",
+      "location": "Palo Alto, CA",
+      "start_date": "2018-01",
+      "end_date": "2019-05",
+      "is_current": false,
+      "achievements": [
+        "Developed internal CRM system using Python Flask and Vue.js, saving sales team 15 hours/week on manual data entry",
+        "Optimized database queries reducing page load times by 60% and improving user satisfaction scores by 25%",
+        "Fixed 50+ production bugs and implemented 20+ new features across legacy PHP and modern JavaScript codebases",
+        "Created comprehensive API documentation using Swagger, reducing onboarding time for new developers by 40%"
+      ],
+      "technologies": ["Python", "Flask", "Vue.js", "JavaScript", "PHP", "MySQL", "Git", "Linux"]
+    }
+  ],
+  "skills": {
+    "technical": [
+      "Python (Django, FastAPI, Flask)",
+      "JavaScript/TypeScript (Node.js, React, Vue.js)",
+      "Cloud Platforms (AWS - EC2, Lambda, S3, RDS, CloudFormation)",
+      "Databases (PostgreSQL, MongoDB, Redis, MySQL, DynamoDB)",
+      "DevOps (Docker, Kubernetes, Terraform, CI/CD, Jenkins, GitHub Actions)",
+      "APIs (RESTful, GraphQL, gRPC)",
+      "Testing (Jest, Pytest, Cypress, TDD, Integration Testing)",
+      "Message Queues (RabbitMQ, Kafka)",
+      "Monitoring (Datadog, New Relic, CloudWatch)",
+      "Version Control (Git, GitHub, GitLab)"
+    ],
+    "soft_skills": [
+      "Technical Leadership (led teams of 5+ engineers)",
+      "Cross-functional Collaboration (Product, Design, Sales, Marketing)",
+      "Agile/Scrum Methodologies (Certified Scrum Master)",
+      "Code Review and Mentorship",
+      "Problem-solving and System Design",
+      "Technical Communication (documentation, presentations)"
+    ],
+    "certifications": [
+      {
+        "name": "AWS Certified Solutions Architect - Associate",
+        "issuer": "Amazon Web Services",
+        "date": "2023-05",
+        "credential_id": "AWS-ASA-12345",
+        "url": "https://www.credly.com/badges/aws-cert-12345"
+      },
+      {
+        "name": "Certified Kubernetes Application Developer (CKAD)",
+        "issuer": "Cloud Native Computing Foundation",
+        "date": "2022-11",
+        "credential_id": "CKAD-67890",
+        "url": "https://www.credly.com/badges/ckad-67890"
+      }
+    ],
+    "languages": [
+      {
+        "language": "English",
+        "proficiency": "Native"
+      },
+      {
+        "language": "Mandarin Chinese",
+        "proficiency": "Professional"
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "University of California, Berkeley",
+      "degree": "Bachelor of Science",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2017-12",
+      "gpa": 3.7,
+      "honors": ["Dean's List (6 semesters)", "Summa Cum Laude"],
+      "relevant_coursework": ["Data Structures", "Algorithms", "Distributed Systems", "Machine Learning", "Database Systems"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "OpenSource Task Manager",
+      "description": "Collaborative task management application with real-time sync and team collaboration features",
+      "technologies": ["React", "Node.js", "Socket.io", "PostgreSQL", "Docker"],
+      "url": "https://task-manager-demo.com",
+      "github": "https://github.com/alexchen/task-manager",
+      "achievements": [
+        "1.2K GitHub stars and 200+ forks",
+        "Featured in top 10 productivity tools on Product Hunt",
+        "Active community with 50+ contributors"
+      ],
+      "date": "2022-06"
+    },
+    {
+      "name": "ML-Powered Code Review Assistant",
+      "description": "Machine learning tool that analyzes pull requests and suggests code improvements",
+      "technologies": ["Python", "TensorFlow", "GitHub API", "FastAPI", "Docker"],
+      "github": "https://github.com/alexchen/code-review-ml",
+      "achievements": [
+        "Reduced code review time by 30% in team trials",
+        "Trained on 10K+ open source repositories"
+      ],
+      "date": "2023-03"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Innovation Award",
+      "issuer": "CloudTech Solutions",
+      "date": "2023-12",
+      "description": "Recognized for cost optimization initiative saving $400K annually"
+    }
+  ],
+  "metadata": {
+    "version": "base-v1.0",
+    "last_updated": "2026-02-07T20:00:00Z",
+    "target_roles": ["Software Engineer", "Senior Software Engineer", "Full Stack Developer", "Backend Engineer"],
+    "ats_keywords": ["Python", "JavaScript", "AWS", "Docker", "Kubernetes", "React", "Node.js", "microservices", "CI/CD", "API development"],
+    "tailored_for": null
+  }
+}
